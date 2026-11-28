@@ -1,38 +1,37 @@
 # Hi, I'm Rohin 👋
 
-### Data Analyst | Python | SQL | Power BI | Tableau | Excel
+**Aspiring Data Analyst | SQL · Python · Power BI · Excel**
 
-I'm a Data Analyst focused on transforming raw data into actionable business insights.
+Recent B.Tech Computer Engineering graduate (Parul University, 2026) building my career in data analytics. I learn by building complete projects. Each one starts with a business question, goes through SQL, Python and Power BI, and ends with a finding a manager could act on.
 
-I work with Python, SQL, Power BI, Tableau, and Excel to perform data cleaning, exploratory data analysis, KPI development, data visualization, and business analysis.
+📍 Vadodara, Gujarat, India · Open to relocate
+💼 Looking for entry-level Data Analyst and Business Analyst roles
+🔗 [LinkedIn](https://www.linkedin.com/in/rohin-kamala2b2773bb)
 
-### 🛠️ Skills
+## Featured projects
 
-- **Programming & Querying:** Python, SQL
-- **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn, EDA, Descriptive Statistics
-- **Business Intelligence:** Power BI, Tableau, Microsoft Excel
-- **Databases:** SQLite
+- **[Olist E-commerce Revenue Analysis](https://github.com/RohinDebugger/olist-ecommerce-analysis)** (SQL on BigQuery, Python, Power BI): analysed 99,441 orders worth 13.22M BRL. Revenue peaked in November 2017 at about 988K BRL, and 97% of orders were delivered.
+- **[SaaS Cohort and Revenue Retention](https://github.com/RohinDebugger/saas-cohort-revenue-retention)** (Python, SQL, Power BI): built cohort retention matrices, MRR trends and LTV:CAC ratios by plan across three datasets.
+- **[HR Employee Attrition Analysis](https://github.com/RohinDebugger/hr-attrition-analysis)** (Python, SQL, Power BI): analysed 1,470 employee records and found 16.12% attrition. Sales had the highest attrition, and employees working overtime left at nearly 3x the rate of others.
+- **Customer Churn and Revenue Risk Analysis**: analysis of customer churn and the revenue put at risk by it.
+
+## Skills
+
+- **Querying:** SQL (Google BigQuery, SQLite)
+- **Programming:** Python (Pandas, NumPy, Matplotlib, Seaborn)
+- **BI and spreadsheets:** Power BI, Microsoft Excel
+- **Analysis:** data cleaning, exploratory data analysis, descriptive statistics, KPI development
 - **Tools:** Git, GitHub, Google Colab
+- **Learning:** Tableau
 
-### 📊 Featured Projects
+## Certifications
 
-**Customer Churn & Revenue Risk Analysis**
-- Analyzed 7,000+ customer records using Python, SQL, and Power BI.
-- Identified customer segments contributing to churn and revenue risk.
+- SQL (Intermediate)
+- SQL Foundations
+- Supervised Machine Learning: Regression and Classification
+- Oracle AI Database Certified Foundations Associate
+- AWS Cloud Practitioner Essentials
 
-**Retail Sales Performance Dashboard**
-- Analyzed sales, profit, and regional performance using Python, Pandas, and Tableau.
-- Built interactive KPI visualizations and trend analysis.
+## Contact
 
-**SaaS Revenue & Cohort Retention Analysis**
-- Analyzed MRR, cohort retention, and LTV:CAC using Python, SQL, and Power BI.
-- Built a Power BI dashboard covering revenue and retention metrics.
-
-### 🎯 Currently Focused On
-
-Building practical Data Analytics projects and strengthening my skills in Python, SQL, Power BI, Tableau, and business-focused analytics.
-
-### 🔗 Connect With Me
-
-- LinkedIn: [Rohin Kamal](https://www.linkedin.com/in/rohin-kamal-a2b2773bb/)
-- GitHub: [RohinDebugger](https://github.com/RohinDebugger)
+Message me on [LinkedIn](https://www.linkedin.com/in/rohin-kamala2b2773bb). Projects, code and dashboards are in my pinned repositories.
